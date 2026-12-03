@@ -1,0 +1,19 @@
+# Archivos compilados de Maven y Java
+target/
+*.class
+*.jar
+*.war
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Proveedor simulado temporal (puerto 8090 - no se entrega en el repositorio según la guía)
+proveedor-07-simulado/
+
+# Archivos PDF de apoyo y estudio
+*.pdf
